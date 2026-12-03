@@ -6,12 +6,12 @@ packages:
 # Every version below was checked against the npm registry on 2026-10-23.
 # The library keeps exact ranges in package.json; the demo app reads these.
 catalog:
-  nuxt: ^4.7.0
+  nuxt: ^4.7.1
   vue: ^3.5.46
   '@nuxtjs/color-mode': ^4.1.0
   tailwindcss: ^4.3.5
   '@tailwindcss/vite': ^4.3.5
-  wrangler: ^4.169.0
+  wrangler: ^4.169.1
   # Classic TypeScript 6: vue-tsc patches the JS compiler, which the native
   # TypeScript 7 does not ship. Move to 7.x when vue-tsc supports it.
   typescript: ^6.0.3
