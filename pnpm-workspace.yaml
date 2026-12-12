@@ -3,24 +3,19 @@
 packages:
   - 'example'
 
-# Every version below was checked against the npm registry on 2026-10-23.
+# Every version below was checked against the npm registry on 2026-12-12.
 # The library keeps exact ranges in package.json; the demo app reads these.
 catalog:
-  nuxt: ^4.7.0
-  vue: ^3.5.46
-  '@nuxtjs/color-mode': ^4.1.0
+  nuxt: ^4.7.1
+  vue: ^3.5.47
+  '@nuxtjs/color-mode': ^4.2.0
   tailwindcss: ^4.3.5
   '@tailwindcss/vite': ^4.3.5
-  wrangler: ^4.169.0
+  wrangler: ^4.173.1
   # Classic TypeScript 6: vue-tsc patches the JS compiler, which the native
   # TypeScript 7 does not ship. Move to 7.x when vue-tsc supports it.
   typescript: ^6.0.3
-  vue-tsc: ^3.3.14
-
-# Nuxt 4.5+ runs on unhead v3. Keep one copy on the release that fixed the
-# Cloudflare preset build break (nuxt/nuxt#35670).
-overrides:
-  unhead: '>=3.4.3'
+  vue-tsc: ^3.4.1
 
 allowBuilds:
   '@parcel/watcher': false
