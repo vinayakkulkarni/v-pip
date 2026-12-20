@@ -63,7 +63,7 @@
     "unplugin-vue": "^8.0.1",
     "vite-plus": "1.9.0",
     "vue": "^3.5.47",
-    "vue-tsc": "^3.4.1"
+    "vue-tsc": "^3.4.3"
   },
   "peerDependencies": {
     "vue": "^3.5.27"

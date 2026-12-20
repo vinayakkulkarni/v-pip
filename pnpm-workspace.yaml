@@ -15,7 +15,7 @@ catalog:
   # Classic TypeScript 6: vue-tsc patches the JS compiler, which the native
   # TypeScript 7 does not ship. Move to 7.x when vue-tsc supports it.
   typescript: ^6.0.3
-  vue-tsc: ^3.4.1
+  vue-tsc: ^3.4.3
 
 allowBuilds:
   '@parcel/watcher': false
